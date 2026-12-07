@@ -10,7 +10,7 @@ export const SKINS: Record<SkinId, BingoSkin> = {
   colombia: {
     id: 'colombia',
     name: 'Colombia',
-    title: 'Bingo de velitas',
+    title: 'Bingo de velitas🕯️',
     headerComponent: 'ColombiaHeader',
   },
   lorieth: {
